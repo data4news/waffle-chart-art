@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Interactive Waffle Chart — D3</title>
+<script src="https://d3js.org/d3.v7.min.js"></script>
+<link rel="stylesheet" href="waffle-chart.css">
+</head>
+<body>
+
+<div class="container">
+  <h1><span id="metric-value"></span> <span id="metric-label"></span></h1>
+  <p class="subtitle">Each square = 1 unit &mdash; hover for details</p>
+  <svg id="waffle"></svg>
+</div>
+<div class="tooltip" id="tooltip"></div>
+
+<script src="waffle-chart.js"></script>
+</body>
+</html>
